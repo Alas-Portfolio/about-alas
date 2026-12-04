@@ -77,7 +77,7 @@ export default {
 
   methods: {
     clickResume() {
-     const pdfUrl = '/pdf/RESUME-FERRER,ALASTAIR.pdf';
+     const pdfUrl = '/pdf/RESUME-FERRER,ALASTAIR(2).pdf';
      window.open(pdfUrl, '_blank', 'noopener,noreferrer');
     },
 
