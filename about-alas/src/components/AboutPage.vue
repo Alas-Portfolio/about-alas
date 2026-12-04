@@ -118,19 +118,19 @@ export default {
           title: "Kuda Electric Vehicle",
           description: "Porfolion Showcase that allows to view and speculate the specifications of Kuda Units as well as the pricings.",
           img: require("../images/KudaElectricVehicle.jpeg"),
-          url: "https://kudaebike.onrender.com"
+          url: "https://kudaebike-57co.onrender.com"
         },
         {
           title: "Faculty Submittals Monitoring System",
           description: "Capstone web application that allows faculty members to submit requirements and monitor progress.",
           img: require("../images/faculty-submittals.png"),
-          url: "https://faculty-submittals.onrender.com"
+          url: "https://faculty-submittals-7wju.onrender.com"
         },
         {
           title: "Barangay Resident Master List",
           description: "React and Bootstrap based system designed for managing resident information.",
           img: require("../images/barangayresidentmasterlist.png"),
-          url: "https://barangayresidentmasterlist.onrender.com/"
+          url: "https://barangayresidentmasterlist-76t3.onrender.com"
         },
         {
           title: "FrameCraters",
